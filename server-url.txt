@@ -1,1 +1,1 @@
-https://dl.strem.io/server/v4.25.2/desktop/server.js
+https://dl.strem.io/server/v4.25.3/desktop/server.js
